@@ -50,7 +50,8 @@ The tool can be found at https://crunchytech.github.io/UBConfigurator/
 
 ### 3. **Generate IP Sheet**
 
-- Click the Generate IP Sheet button 
+- Click the Generate IP Sheet button
+> NOTE: If the client provides their own IP device assignments you will have to update both this generated file and the (4. Server Config File) 
 
 #### ✅ **Excel File (LaneGroups-IPSheet.xlsx)**
 
@@ -70,7 +71,7 @@ Includes:
 
 - Click the **Generate Server Config File** button
 
-
+> NOTE: If the client provides their own IP device assignments you will have to update both this generated file and the (3. IP Sheet) 
 
 
 #### ✅ **CSV File (InstallConfig.csv)**
